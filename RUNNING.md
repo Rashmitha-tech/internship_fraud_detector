@@ -11,9 +11,11 @@ Quick start (development):
    Windows PowerShell example:
    $Env:JAVA_HOME = 'C:\Users\admin\.jdk\jdk-21.0.8'
 
-3. Run the application:
+3. Run the application (using H2 in-memory DB for quick start):
 
-   .\\mvnw spring-boot:run
+   .\\mvnw -Dspring-boot.run.profiles=dev spring-boot:run
+
+   (Or set `spring.profiles.active=dev` in your environment or command line.)
 
 4. Open the browser and visit:
 
