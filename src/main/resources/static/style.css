@@ -1,0 +1,136 @@
+/* ===== General ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: #f4f7f9;
+    color: #333;
+}
+
+a {
+    color: #4a90e2;
+    text-decoration: none;
+}
+
+a:hover { text-decoration: underline; }
+
+/* ===== Auth Pages ===== */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+}
+
+.auth-card {
+    background: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.auth-card h1 {
+    margin-bottom: 10px;
+    color: #4a90e2;
+}
+
+.auth-card p {
+    margin-bottom: 20px;
+    color: #666;
+}
+
+.auth-card input, .auth-card select, .auth-card textarea, .auth-card button {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+}
+
+.auth-card button {
+    background: #4a90e2;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.auth-card button:hover {
+    background: #357ab8;
+}
+
+.auth-footer {
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.error {
+    color: red;
+}
+
+/* ===== Dashboards ===== */
+.dashboard-header {
+    background: #4a90e2;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dashboard-header a {
+    color: white;
+    font-weight: bold;
+}
+
+.dashboard-container {
+    padding: 30px 40px;
+}
+
+.dashboard-container h2 {
+    margin-bottom: 20px;
+    color: #4a90e2;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card-grid .card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.card-grid .card:hover {
+    transform: translateY(-5px);
+}
+
+.card-grid .card h3 {
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+.card-grid .card p {
+    margin: 5px 0;
+    color: #555;
+}
+
+.form-section {
+    margin-bottom: 40px;
+}
+
+.form-section form input,
+.form-section form textarea,
+.form-section form button {
+    margin-bottom: 15px;
+}

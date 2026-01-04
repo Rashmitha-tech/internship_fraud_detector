@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Dashboard | Internship Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="dashboard-header">
+    <h1>Company Dashboard</h1>
+    <nav>
+        <a href="login.html">Logout</a>
+    </nav>
+</header>
+<main class="dashboard-container">
+    <section class="form-section">
+        <h2>Post New Internship</h2>
+        <form id="postForm">
+            <input type="text" id="title" name="title" placeholder="Internship Title" required>
+            <textarea id="description" name="description" placeholder="Description" required></textarea>
+            <input type="text" id="companyName" name="companyName" placeholder="Company Name" required>
+            <button type="submit">Post Internship</button>
+        </form>
+    </section>
+    <section class="internship-section">
+        <h2>Your Posted Internships</h2>
+        <div id="internshipList" class="card-grid">
+            <!-- JS dynamically loads internships -->
+        </div>
+    </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

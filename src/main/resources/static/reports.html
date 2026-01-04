@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Fraud Analytics</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<header>
+    <img src="/images/logo.png" height="40" style="vertical-align: middle;">
+    Internship Fraud Analytics
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Summary</h2>
+        <p>Total Internships: <span th:text="${total}"></span></p>
+        <p>Fake Detected: <span th:text="${fake}"></span></p>
+        <p>Verified: <span th:text="${total - fake}"></span></p>
+    </div>
+
+    <div class="card">
+        <h2>Fraud Distribution</h2>
+        <canvas id="fraudChart" width="400" height="200"></canvas>
+    </div>
+
+</div>
+
+<script>
+    const ctx = document.getElementById('fraudChart').getContext('2d');
+    const fraudChart = new Chart(ctx, {
+        type: 'doughnut',
+        data: {
+            labels: ['Verified', 'Fake'],
+            datasets: [{
+                label: 'Internship Status',
+                data: [/*[[${total - fake}]]*/, /*[[${fake}]]*/],
+                backgroundColor: ['#4CAF50', '#F44336'],
+                borderWidth: 1
+            }]
+        },
+        options: {
+            responsive: true,
+            plugins: {
+                legend: {
+                    position: 'bottom'
+                },
+                title: {
+                    display: true,
+                    text: 'Verified vs Fake Internships'
+                }
+            }
+        }
+    });
+</script>
+
+</body>
+</html>
